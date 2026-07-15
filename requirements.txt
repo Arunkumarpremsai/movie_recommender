@@ -1,0 +1,10 @@
+pandas>=1.5.3
+numpy>=1.26.4
+scikit-learn>=1.2.2
+# Use the GitHub version for Python 3.11 compatibility
+git+https://github.com/NicolasHug/Surprise.git
+fastapi==0.95.0
+uvicorn==0.22.0
+# Update joblib to meet scikit-surprise requirements
+joblib>=1.4.0
+pydantic==1.10.7
